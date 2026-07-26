@@ -19,19 +19,20 @@ Olá! Meu nome é Myllena, tenho 21 anos e sou estudante do Bacharelado em Ciên
 
 <p>
     <img
-        height="180"
+        height="200"
         style="padding-right: 10px;
         alt="Estatísticas do GitHub"
         src="https://github-stats-extended.vercel.app/api?username=MyllenaSales&theme=synthwave&include_all_commits=true"
     />
     <img
-        height="180"
+        height="200"
         alt="Linguagens mais utilizadas"
         src="https://github-stats-extended.vercel.app/api/top-langs/?username=MyllenaSales&theme=synthwave&include_all_commits=true"
     />
 </p>
 
 <p >
-  <img src="https://i.pinimg.com/originals/da/3f/5c/da3f5c710c39893708d3664d01da643d.gif" alt="GIF de programação" width="414" style="border-radius: 7px; border: 1px solid white"
+  <img src="./assets/shinobu.gif" alt="GIF de programação" width="461" style="border-radius: 7px;"
   />
 </p>
+
