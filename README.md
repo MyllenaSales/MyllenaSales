@@ -4,7 +4,7 @@
 
 Olá! Meu nome é Myllena, tenho 21 anos e sou estudante de Ciência da Computação no IFBA – Campus Paulo Afonso, onde também me formei como Técnica em Informática. Atualmente, meus principais interesses estão voltados para o desenvolvimento Front-end, buscando criar interfaces web modernas, responsivas e centradas na experiência do usuário. Também possuo experiência em redes de computadores, suporte técnico e cabeamento estruturado.
 
-### 🛠️ Tecnologias
+### 👾 Tecnologias
 
 <p>
     <img alt="Java" title="Java" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"/>
@@ -16,8 +16,8 @@ Olá! Meu nome é Myllena, tenho 21 anos e sou estudante de Ciência da Computa�
     <img alt="C" title="C" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-line.svg"/>
 </p>
 
-<p align="center">
-  <img src="./assets/shinobu.gif" alt="GIF de programação"
+<p>
+  <img src="./assets/shinobu.gif" alt="GIF de programação" width="300" 
   />
 </p>
 
