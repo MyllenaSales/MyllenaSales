@@ -2,7 +2,7 @@
 
 **`Minha Jornada como Desenvolvedora de Software`**
 
-Olá! Meu nome é Myllena, tenho 21 anos e sou estudante de Ciência da Computação no IFBA – Campus Paulo Afonso, onde também me formei como Técnica em Informática. Atualmente, meus principais interesses estão voltados para o desenvolvimento Front-end, buscando criar interfaces web modernas, responsivas e centradas na experiência do usuário.
+Olá! Meu nome é Myllena, tenho 21 anos e sou estudante de Ciência da Computação no IFBA – Campus Paulo Afonso, onde também me formei como Técnica em Informática. Atualmente, meus principais interesses estão voltados para o desenvolvimento de software.
 
 ### 👾 Tecnologias
 
